@@ -1,0 +1,21 @@
+{
+  "name": "password-generator",
+  "version": "1.0.0",
+  "description": "A clean, minimalistic password generator",
+  "main": "dist/app.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "dev": "tsc && open index.html"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "keywords": [
+    "password",
+    "generator",
+    "typescript"
+  ],
+  "author": "Rory Flint",
+  "license": "MIT"
+}
