@@ -32,9 +32,7 @@ class PasswordGenerator {
     if (!app) return;
 
     app.innerHTML = `
-      <div class="container">
-        <h1>Password Generator</h1>
-        
+      <div class="container">        
         <div class="password-display">
           <input type="text" id="password" readonly>
           <button id="copy-btn" title="Copy to clipboard">
